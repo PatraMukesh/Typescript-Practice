@@ -1,0 +1,29 @@
+{
+  "name": "ts-practice",
+  "version": "1.0.0",
+  "description": "TypeScript learning project for Node.js and NestJS",
+  "main": "index.js",
+  "scripts": {
+    "file": "node --import tsx",
+    "all": "node scripts/run-practice.mjs all",
+    "basics": "node scripts/run-practice.mjs topic basics",
+    "functions": "node scripts/run-practice.mjs topic functions",
+    "objects": "node scripts/run-practice.mjs topic objects",
+    "oop": "node scripts/run-practice.mjs topic oop",
+    "generics": "node scripts/run-practice.mjs topic generics",
+    "modules": "node scripts/run-practice.mjs topic modules",
+    "advanced": "node scripts/run-practice.mjs topic advanced",
+    "async": "node scripts/run-practice.mjs topic async",
+    "decorators": "node scripts/run-practice.mjs topic decorators",
+    "node": "node scripts/run-practice.mjs topic node",
+    "run": "npm run file --"
+  },
+  "keywords": ["typescript", "nodejs", "nestjs"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  }
+}
